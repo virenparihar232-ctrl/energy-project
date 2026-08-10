@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoltRush - Energy Drink</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Popup Form -->
+
+<div class="form-overlay" id="formOverlay">
+
+    <div class="popup-form">
+
+        <button class="close-form" id="closeForm">
+            ×
+        </button>
+
+        <h2>Join VoltRush</h2>
+
+        <p>
+            Enter your details and we'll get in touch with you.
+        </p>
+
+        <form id="popupForm">
+
+            <label for="popupName">
+                Name
+            </label>
+
+            <input
+                type="text"
+                id="popupName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="popupEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="popupEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label for="popupFlavour">
+                Favourite Flavour
+            </label>
+
+            <select id="popupFlavour" required>
+
+                <option value="">
+                    Select flavour
+                </option>
+
+                <option value="Berry Blast">
+                    Berry Blast
+                </option>
+
+                <option value="Mango Storm">
+                    Mango Storm
+                </option>
+
+                <option value="Blue Ice">
+                    Blue Ice
+                </option>
+
+                <option value="Watermelon Rush">
+                    Watermelon Rush
+                </option>
+
+                <option value="Lime Charge">
+                    Lime Charge
+                </option>
+
+            </select>
+
+
+            <label for="popupMessage">
+                Message
+            </label>
+
+            <textarea
+                id="popupMessage"
+                rows="4"
+                placeholder="Write your message"
+            ></textarea>
+
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+    <header class="navbar">
+
+        <div class="logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+             
+        </nav>
+        <button class="btn" id="openForm">
+    Get Started
+</button>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">POWER YOUR MOMENT</p>
+
+            <h1>
+                Taste the <span>Rush.</span>
+            </h1>
+
+            <p>
+                Refresh your day with VoltRush energy drinks.
+                Great taste, bold flavours and a fresh energy experience.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="flavours.html" class="btn">Explore Flavours</a>
+                <a href="about.html" class="btn btn-light">About Us</a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/lime.png" alt="VoltRush Lime Charge">
+        </div>
+
+    </section>
+
+
+    <!-- Featured Flavours -->
+    <section class="section">
+
+        <div class="section-heading">
+
+            <p>OUR FLAVOURS</p>
+
+            <h2>Choose Your Rush</h2>
+
+            <span>
+                Find your favourite VoltRush flavour.
+            </span>
+
+        </div>
+
+
+        <div class="flavour-grid">
+
+            <div class="flavour-card">
+                <img src="images/lime.png" alt="Lime Charge">
+
+                <h3>Lime Charge</h3>
+
+                <p>
+                    A zesty lime flavour with a refreshing finish.
+                </p>
+
+                <a href="flavours.html">View Flavour →</a>
+            </div>
+
+
+            <div class="flavour-card">
+                <img src="images/mango.png" alt="Mango Storm">
+
+                <h3>Mango Storm</h3>
+
+                <p>
+                    A tropical mango flavour made for a bold refresh.
+                </p>
+
+                <a href="flavours.html">View Flavour →</a>
+            </div>
+
+
+            <div class="flavour-card">
+                <img src="images/iceblue.png" alt="Blue Ice">
+
+                <h3>Blue Ice</h3>
+
+                <p>
+                    Cool, refreshing and perfect for an energetic day.
+                </p>
+
+                <a href="flavours.html">View Flavour →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why VoltRush -->
+    <section class="why-section">
+
+        <div class="why-content">
+
+            <p class="small-title">WHY VOLTRUSH?</p>
+
+            <h2>Made for Your Everyday Rush</h2>
+
+            <p>
+                Whether you're studying, working, gaming or simply
+                enjoying your day, VoltRush is made to bring a bold
+                flavour experience to your routine.
+            </p>
+
+            <a href="about.html" class="btn">Learn More</a>
+
+        </div>
+
+
+        <div class="why-boxes">
+
+            <div class="why-box">
+                <h3>05</h3>
+                <p>Unique Flavours</p>
+            </div>
+
+            <div class="why-box">
+                <h3>100%</h3>
+                <p>Bold Taste</p>
+            </div>
+
+            <div class="why-box">
+                <h3>24/7</h3>
+                <p>Ready for the Rush</p>
+            </div>
+
+            <div class="why-box">
+                <h3>1</h3>
+                <p>VoltRush Brand</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="section testimonial-section">
+
+        <div class="section-heading">
+
+            <p>WHAT PEOPLE SAY</p>
+
+            <h2>Customer Reviews</h2>
+
+        </div>
+
+
+        <div class="testimonial-container">
+
+            <button class="slider-btn" id="prevBtn">‹</button>
+
+            <div class="testimonial">
+
+                <p id="testimonialText">
+                    "Berry Blast is my favourite. The flavour is really
+                    refreshing and the can looks amazing."
+                </p>
+
+                <h3 id="testimonialName">Rahul</h3>
+
+                <span id="testimonialRole">Student</span>
+
+            </div>
+
+            <button class="slider-btn" id="nextBtn">›</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <div>
+            <h2>Stay in the Rush</h2>
+
+            <p>
+                Subscribe for new flavours and VoltRush updates.
+            </p>
+        </div>
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit">Subscribe</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <p>
+            Taste the rush. Enjoy the moment.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+             <a href="gallery.html">Gallery</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 VoltRush. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoltRush - Flavours</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Popup Form -->
+
+<div class="form-overlay" id="formOverlay">
+
+    <div class="popup-form">
+
+        <button class="close-form" id="closeForm">
+            ×
+        </button>
+
+        <h2>Join VoltRush</h2>
+
+        <p>
+            Enter your details and we'll get in touch with you.
+        </p>
+
+        <form id="popupForm">
+
+            <label for="popupName">
+                Name
+            </label>
+
+            <input
+                type="text"
+                id="popupName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="popupEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="popupEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label for="popupFlavour">
+                Favourite Flavour
+            </label>
+
+            <select id="popupFlavour" required>
+
+                <option value="">
+                    Select flavour
+                </option>
+
+                <option value="Berry Blast">
+                    Berry Blast
+                </option>
+
+                <option value="Mango Storm">
+                    Mango Storm
+                </option>
+
+                <option value="Blue Ice">
+                    Blue Ice
+                </option>
+
+                <option value="Watermelon Rush">
+                    Watermelon Rush
+                </option>
+
+                <option value="Lime Charge">
+                    Lime Charge
+                </option>
+
+            </select>
+
+
+            <label for="popupMessage">
+                Message
+            </label>
+
+            <textarea
+                id="popupMessage"
+                rows="4"
+                placeholder="Write your message"
+            ></textarea>
+
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+             
+        </nav>
+            <button class="btn" id="openForm">
+    Get Started
+</button>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+    </header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+
+        <p class="small-title">DISCOVER VOLTRUSH</p>
+
+        <h1>Our Flavours</h1>
+
+        <p>
+            Five bold flavours. Find the one that matches your mood.
+        </p>
+
+    </section>
+
+
+    <!-- Search and Filter -->
+    <section class="flavour-section">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="flavourSearch"
+                placeholder="Search flavour..."
+            >
+
+        </div>
+
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="berry">
+                Berry
+            </button>
+
+            <button class="filter-btn" data-filter="mango">
+                Mango
+            </button>
+
+            <button class="filter-btn" data-filter="ice">
+                Ice
+            </button>
+
+            <button class="filter-btn" data-filter="watermelon">
+                Watermelon
+            </button>
+
+            <button class="filter-btn" data-filter="lime">
+                Lime
+            </button>
+
+        </div>
+
+
+        <!-- Flavour Cards -->
+        <div class="all-flavours">
+
+            <div class="flavour-card flavour-item" data-category="berry">
+
+                <img src="images/berry.png" alt="Berry Blast">
+
+                <div class="flavour-info">
+
+                    <span>FRUITY</span>
+
+                    <h2>Berry Blast</h2>
+
+                    <p>
+                        A refreshing berry flavour with a sweet and fruity taste.
+                    </p>
+
+                    <button class="view-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="flavour-card flavour-item" data-category="mango">
+
+                <img src="images/mango.png" alt="Mango Storm">
+
+                <div class="flavour-info">
+
+                    <span>TROPICAL</span>
+
+                    <h2>Mango Storm</h2>
+
+                    <p>
+                        A tropical mango flavour with a bold and refreshing taste.
+                    </p>
+
+                    <button class="view-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="flavour-card flavour-item" data-category="ice">
+
+                <img src="images/iceblue.png" alt="Blue Ice">
+
+                <div class="flavour-info">
+
+                    <span>COOL</span>
+
+                    <h2>Blue Ice</h2>
+
+                    <p>
+                        A cool blue flavour designed for a refreshing experience.
+                    </p>
+
+                    <button class="view-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="flavour-card flavour-item" data-category="watermelon">
+
+                <img
+                    src="images/water.png"
+                    alt="Watermelon Rush"
+                >
+
+                <div class="flavour-info">
+
+                    <span>FRESH</span>
+
+                    <h2>Watermelon Rush</h2>
+
+                    <p>
+                        A juicy watermelon flavour with a fresh fruity taste.
+                    </p>
+
+                    <button class="view-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="flavour-card flavour-item" data-category="lime">
+
+                <img src="images/lime.png" alt="Lime Charge">
+
+                <div class="flavour-info">
+
+                    <span>CITRUS</span>
+
+                    <h2>Lime Charge</h2>
+
+                    <p>
+                        A zesty lime flavour with a fresh citrus finish.
+                    </p>
+
+                    <button class="view-btn">
+                        Explore
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <div>
+            <h2>Get VoltRush Updates</h2>
+
+            <p>
+                Be the first to know about new flavours.
+            </p>
+        </div>
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Your email address"
+                required
+            >
+
+            <button type="submit">Subscribe</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <p>Taste the rush. Enjoy the moment.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+             <a href="gallery.html">Gallery</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 VoltRush. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

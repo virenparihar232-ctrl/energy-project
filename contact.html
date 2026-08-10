@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoltRush - Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    <!-- Popup Form -->
+
+<div class="form-overlay" id="formOverlay">
+
+    <div class="popup-form">
+
+        <button class="close-form" id="closeForm">
+            ×
+        </button>
+
+        <h2>Join VoltRush</h2>
+
+        <p>
+            Enter your details and we'll get in touch with you.
+        </p>
+
+        <form id="popupForm">
+
+            <label for="popupName">
+                Name
+            </label>
+
+            <input
+                type="text"
+                id="popupName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="popupEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="popupEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label for="popupFlavour">
+                Favourite Flavour
+            </label>
+
+            <select id="popupFlavour" required>
+
+                <option value="">
+                    Select flavour
+                </option>
+
+                <option value="Berry Blast">
+                    Berry Blast
+                </option>
+
+                <option value="Mango Storm">
+                    Mango Storm
+                </option>
+
+                <option value="Blue Ice">
+                    Blue Ice
+                </option>
+
+                <option value="Watermelon Rush">
+                    Watermelon Rush
+                </option>
+
+                <option value="Lime Charge">
+                    Lime Charge
+                </option>
+
+            </select>
+
+
+            <label for="popupMessage">
+                Message
+            </label>
+
+            <textarea
+                id="popupMessage"
+                rows="4"
+                placeholder="Write your message"
+            ></textarea>
+
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+             <a href="gallery.html">Gallery</a>
+
+        </nav>
+            <button class="btn" id="openForm">
+    Get Started
+</button>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+    </header>
+
+
+    <!-- Header -->
+    <section class="page-header">
+
+        <p class="small-title">GET IN TOUCH</p>
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have a question? We'd love to hear from you.
+        </p>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <p class="small-title">CONTACT</p>
+
+            <h2>Let's Talk</h2>
+
+            <p>
+                Have feedback about a VoltRush flavour?
+                Send us a message.
+            </p>
+
+
+            <div class="contact-item">
+
+                <h3>Email</h3>
+
+                <p>
+                    hello@voltrush.com
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Phone</h3>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Location</h3>
+
+                <p>
+                    Rajasthan, India
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+
+            <form id="contactForm">
+
+                <label for="name">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="faq-section">
+
+        <div class="section-heading">
+
+            <p>FAQ</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    What flavours does VoltRush have?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        VoltRush currently features Berry Blast,
+                        Mango Storm, Blue Ice, Watermelon Rush
+                        and Lime Charge.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Where can I find VoltRush?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        You can use our website to explore all
+                        available VoltRush flavours.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Which flavour is the most popular?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Berry Blast is one of our featured flavours,
+                        but everyone has their own favourite.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    How can I contact VoltRush?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        You can send us a message using the contact
+                        form on this page.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <div>
+
+            <h2>Don't Miss the Rush</h2>
+
+            <p>
+                Subscribe for VoltRush updates.
+            </p>
+
+        </div>
+
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <p>Taste the rush. Enjoy the moment.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+    
+
+        </div>
+
+        <p class="copyright">
+            © 2026 VoltRush. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

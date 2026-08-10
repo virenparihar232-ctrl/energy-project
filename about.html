@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoltRush - About</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    <!-- Popup Form -->
+
+<div class="form-overlay" id="formOverlay">
+
+    <div class="popup-form">
+
+        <button class="close-form" id="closeForm">
+            ×
+        </button>
+
+        <h2>Join VoltRush</h2>
+
+        <p>
+            Enter your details and we'll get in touch with you.
+        </p>
+
+        <form id="popupForm">
+
+            <label for="popupName">
+                Name
+            </label>
+
+            <input
+                type="text"
+                id="popupName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label for="popupEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="popupEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label for="popupFlavour">
+                Favourite Flavour
+            </label>
+
+            <select id="popupFlavour" required>
+
+                <option value="">
+                    Select flavour
+                </option>
+
+                <option value="Berry Blast">
+                    Berry Blast
+                </option>
+
+                <option value="Mango Storm">
+                    Mango Storm
+                </option>
+
+                <option value="Blue Ice">
+                    Blue Ice
+                </option>
+
+                <option value="Watermelon Rush">
+                    Watermelon Rush
+                </option>
+
+                <option value="Lime Charge">
+                    Lime Charge
+                </option>
+
+            </select>
+
+
+            <label for="popupMessage">
+                Message
+            </label>
+
+            <textarea
+                id="popupMessage"
+                rows="4"
+                placeholder="Write your message"
+            ></textarea>
+
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        
+
+        </nav>
+            <button class="btn" id="openForm">
+    Get Started
+</button>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+    </header>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+
+        <p class="small-title">OUR STORY</p>
+
+        <h1>About VoltRush</h1>
+
+        <p>
+            A simple idea. Great taste. A whole lot of rush.
+        </p>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about-section">
+
+        <div class="about-image">
+
+            <img
+                src="images/about.png"
+                alt="VoltRush Energy Drink"
+            >
+
+        </div>
+
+
+        <div class="about-content">
+
+            <p class="small-title">WHO WE ARE</p>
+
+            <h2>Energy with Personality</h2>
+
+            <p>
+                VoltRush is an energy drink brand created for people
+                who enjoy bold flavours and an energetic lifestyle.
+            </p>
+
+            <p>
+                We believe an energy drink should not only be about
+                energy. It should also be about taste, design and
+                enjoying the moment.
+            </p>
+
+            <a href="flavours.html" class="btn">
+                Explore Our Flavours
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Stats -->
+    <section class="stats-section">
+
+        <div class="stat-box">
+
+            <h2>05</h2>
+
+            <p>Flavours</p>
+
+        </div>
+
+
+        <div class="stat-box">
+
+            <h2>01</h2>
+
+            <p>Big Idea</p>
+
+        </div>
+
+
+        <div class="stat-box">
+
+            <h2>100%</h2>
+
+            <p>Bold Taste</p>
+
+        </div>
+
+
+        <div class="stat-box">
+
+            <h2>24/7</h2>
+
+            <p>Rush</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="section testimonial-section">
+
+        <div class="section-heading">
+
+            <p>OUR COMMUNITY</p>
+
+            <h2>What They Say</h2>
+
+        </div>
+
+
+        <div class="testimonial-container">
+
+            <button class="slider-btn" id="prevBtn">‹</button>
+
+            <div class="testimonial">
+
+                <p id="testimonialText">
+                    "VoltRush has some really interesting flavours.
+                    Blue Ice is my favourite."
+                </p>
+
+                <h3 id="testimonialName">Aman</h3>
+
+                <span id="testimonialRole">College Student</span>
+
+            </div>
+
+            <button class="slider-btn" id="nextBtn">›</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <div>
+
+            <h2>Join the Rush</h2>
+
+            <p>
+                Get updates about VoltRush.
+            </p>
+
+        </div>
+
+
+        <form id="newsletterForm">
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            Volt<span>Rush</span>
+        </div>
+
+        <p>Taste the rush. Enjoy the moment.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="flavours.html">Flavours</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+             <a href="gallery.html">Gallery</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 VoltRush. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
